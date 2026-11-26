@@ -1,17 +1,17 @@
 {
   "1343.T": {
     "status": "above",
-    "current_yield": 5.21,
-    "price_jpy": 1789.0,
+    "current_yield": 5.14,
+    "price_jpy": 1811.5,
     "dividend_jpy": 93.2,
     "threshold": 4.2,
-    "last_trade_date": "2026-11-24",
+    "last_trade_date": "2026-11-25",
     "last_year": 2026,
     "baseline": {
       "years": 13,
       "yield": 4.2
     },
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-11-27",
     "last_notified": "2026-11-21",
     "last_reminded": "2026-11-21",
     "crossed_above_date": "2026-02-27",
