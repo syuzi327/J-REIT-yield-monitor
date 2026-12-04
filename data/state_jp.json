@@ -11,13 +11,13 @@
       "years": 13,
       "yield": 4.2
     },
-    "last_checked": "2026-12-03",
-    "last_notified": "2026-11-28",
-    "last_reminded": "2026-11-28",
+    "last_checked": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "last_reminded": "2026-12-05",
     "crossed_above_date": "2026-02-27",
     "crossed_above_yield": 4.24,
     "crossed_above_price_jpy": 2167.0,
-    "last_reminded_yield": 5.18,
-    "last_reminded_price_jpy": 1797.5
+    "last_reminded_yield": 5.33,
+    "last_reminded_price_jpy": 1749.0
   }
 }
