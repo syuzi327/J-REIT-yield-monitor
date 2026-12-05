@@ -5,13 +5,13 @@
     "price_jpy": 1749.0,
     "dividend_jpy": 93.2,
     "threshold": 4.2,
-    "last_trade_date": "2026-12-03",
+    "last_trade_date": "2026-12-04",
     "last_year": 2026,
     "baseline": {
       "years": 13,
       "yield": 4.2
     },
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-06",
     "last_notified": "2026-12-05",
     "last_reminded": "2026-12-05",
     "crossed_above_date": "2026-02-27",
